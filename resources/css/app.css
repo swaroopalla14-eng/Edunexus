@@ -1,0 +1,7 @@
+/* We move our styles from public/style.css to here for Vite to bundle */
+@import '../../public/style.css';
+
+/* Add any new styles here */
+body {
+    transition: background-color 0.3s;
+}

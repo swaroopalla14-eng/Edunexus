@@ -1,0 +1,42 @@
+[Fri Mar 27 11:40:00 2026] PHP 8.5.3 Development Server (http://localhost:8003) started
+[Fri Mar 27 11:42:33 2026] [::1]:52268 Accepted
+[Fri Mar 27 11:42:34 2026] PHP Warning:  require(/Users/evp/Desktop/edu nexus /php-backend/src/../views/home.php): Failed to open stream: No such file or directory in /Users/evp/Desktop/edu nexus /php-backend/src/routes.php on line 93
+[Fri Mar 27 11:42:34 2026] PHP Fatal error:  Uncaught Error: Failed opening required '/Users/evp/Desktop/edu nexus /php-backend/src/../views/home.php' (include_path='.:/opt/homebrew/Cellar/php/8.5.3/share/php/pear') in /Users/evp/Desktop/edu nexus /php-backend/src/routes.php:93
+Stack trace:
+#0 [internal function]: {closure:/Users/evp/Desktop/edu nexus /php-backend/src/routes.php:92}()
+#1 /Users/evp/Desktop/edu nexus /php-backend/src/Router.php(54): call_user_func_array(Object(Closure), Array)
+#2 /Users/evp/Desktop/edu nexus /php-backend/public/index.php(35): App\Router->dispatch('/', 'GET')
+#3 {main}
+  thrown in /Users/evp/Desktop/edu nexus /php-backend/src/routes.php on line 93
+[Fri Mar 27 11:42:34 2026] [::1]:52268 [200]: GET / - Uncaught Error: Failed opening required '/Users/evp/Desktop/edu nexus /php-backend/src/../views/home.php' (include_path='.:/opt/homebrew/Cellar/php/8.5.3/share/php/pear') in /Users/evp/Desktop/edu nexus /php-backend/src/routes.php:93
+Stack trace:
+#0 [internal function]: {closure:/Users/evp/Desktop/edu nexus /php-backend/src/routes.php:92}()
+#1 /Users/evp/Desktop/edu nexus /php-backend/src/Router.php(54): call_user_func_array(Object(Closure), Array)
+#2 /Users/evp/Desktop/edu nexus /php-backend/public/index.php(35): App\Router->dispatch('/', 'GET')
+#3 {main}
+  thrown in /Users/evp/Desktop/edu nexus /php-backend/src/routes.php on line 93
+[Fri Mar 27 11:42:34 2026] [::1]:52268 Closing
+[Fri Mar 27 11:42:36 2026] [::1]:52269 Accepted
+[Fri Mar 27 11:42:36 2026] [::1]:52269 [404]: GET /apple-touch-icon-precomposed.png
+[Fri Mar 27 11:42:36 2026] [::1]:52269 Closing
+[Fri Mar 27 11:42:36 2026] [::1]:52270 Accepted
+[Fri Mar 27 11:42:36 2026] [::1]:52270 [404]: GET /favicon.ico
+[Fri Mar 27 11:42:36 2026] [::1]:52270 Closing
+[Fri Mar 27 11:42:36 2026] [::1]:52271 Accepted
+[Fri Mar 27 11:42:36 2026] [::1]:52271 [404]: GET /apple-touch-icon.png
+[Fri Mar 27 11:42:36 2026] [::1]:52271 Closing
+[Fri Mar 27 11:42:36 2026] [::1]:52272 Accepted
+[Fri Mar 27 11:42:36 2026] [::1]:52272 [404]: GET /favicon.ico
+[Fri Mar 27 11:42:36 2026] [::1]:52272 Closing
+[Fri Mar 27 11:44:07 2026] [::1]:52303 Accepted
+[Fri Mar 27 11:44:08 2026] [::1]:52303 [200]: GET /
+[Fri Mar 27 11:44:08 2026] [::1]:52303 Closing
+[Fri Mar 27 11:44:18 2026] [::1]:52309 Accepted
+[Fri Mar 27 11:44:25 2026] [::1]:52309 [200]: GET /login
+[Fri Mar 27 11:44:25 2026] [::1]:52309 Closing
+[Fri Mar 27 11:44:50 2026] [::1]:52313 Accepted
+[Fri Mar 27 11:44:50 2026] [::1]:52313 [302]: POST /login
+[Fri Mar 27 11:44:50 2026] [::1]:52313 Closing
+[Fri Mar 27 11:44:50 2026] [::1]:52314 Accepted
+[Fri Mar 27 11:44:50 2026] [::1]:52314 [200]: GET /login
+[Fri Mar 27 11:44:50 2026] [::1]:52314 Closing

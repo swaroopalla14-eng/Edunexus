@@ -1,0 +1,11 @@
+{
+    "name": "edunexus/php-backend",
+    "description": "PHP port of Edu Nexus backend",
+    "type": "project",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
